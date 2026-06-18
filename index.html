@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Harmony Now | Telehealth Psychiatric Mental Health Care</title>
+    <style>
+        :root {
+            --forest-dark: #1a3d2e;
+            --forest: #2d5a45;
+            --forest-light: #3d7a5a;
+            --sage: #8fbc8f;
+            --cream: #f8f6f1;
+            --warm-white: #fdfcfa;
+            --charcoal: #2c2c2c;
+            --soft-gray: #5a5a5a;
+            --accent-gold: #c9a959;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            line-height: 1.7;
+            color: var(--charcoal);
+            background: var(--warm-white);
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--forest-dark) 0%, var(--forest) 100%);
+            color: var(--cream);
+            padding: 100px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            opacity: 0.5;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .hero h1 {
+            font-size: 3.2rem;
+            font-weight: 400;
+            margin-bottom: 24px;
+            line-height: 1.2;
+            letter-spacing: -0.02em;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.25rem;
+            opacity: 0.95;
+            margin-bottom: 40px;
+            font-weight: 300;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: var(--accent-gold);
+            color: var(--forest-dark);
+            padding: 18px 48px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            border: 2px solid var(--accent-gold);
+        }
+        
+        .cta-button:hover {
+            background: transparent;
+            color: var(--accent-gold);
+        }
+        
+        /* Section Styling */
+        .section {
+            padding: 80px 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .section-alt {
+            background: var(--cream);
+        }
+        
+        .section-dark {
+            background: var(--forest-dark);
+            color: var(--cream);
+        }
+        
+        h2 {
+            font-size: 2.2rem;
+            font-weight: 400;
+            margin-bottom: 24px;
+            color: var(--forest-dark);
+        }
+        
+        .section-dark h2 {
+            color: var(--cream);
+        }
+        
+        h3 {
+            font-size: 1.5rem;
+            font-weight: 400;
+            margin-bottom: 16px;
+            color: var(--forest);
+        }
+        
+        .section-dark h3 {
+            color: var(--sage);
+        }
+        
+        p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            color: var(--soft-gray);
+        }
+        
+        .section-dark p {
+            color: rgba(248, 246, 241, 0.85);
+        }
+        
+        /* Who It's For */
+        .who-for {
+            font-size: 1.2rem;
+            line-height: 1.9;
+            color: var(--charcoal);
+        }
+        
+        /* Problems List */
+        .problems-grid {
+            display: grid;
+            gap: 16px;
+            margin-top: 32px;
+        }
+        
+        .problem-item {
+            background: white;
+            padding: 24px 28px;
+            border-left: 4px solid var(--forest);
+            border-radius: 0 8px 8px 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            font-size: 1.1rem;
+            color: var(--charcoal);
+        }
+        
+        /* Steps */
+        .steps {
+            display: grid;
+            gap: 32px;
+            margin-top: 40px;
+        }
+        
+        .step {
+            display: flex;
+            gap: 24px;
+            align-items: flex-start;
+        }
+        
+        .step-number {
+            width: 56px;
+            height: 56px;
+            background: var(--forest);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 600;
+            flex-shrink: 0;
+        }
+        
+        .step-content h3 {
+            margin-bottom: 8px;
+        }
+        
+        /* NP Bio */
+        .bio-section {
+            display: grid;
+            gap: 40px;
+            align-items: center;
+        }
+        
+        .bio-photo {
+            width: 200px;
+            height: 200px;
+            background: var(--forest-light);
+            border-radius: 50%;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 0.9rem;
+        }
+        
+        /* FAQs */
+        .faq-item {
+            margin-bottom: 32px;
+            padding-bottom: 32px;
+            border-bottom: 1px solid rgba(45, 90, 69, 0.2);
+        }
+        
+        .faq-item:last-child {
+            border-bottom: none;
+        }
+        
+        .faq-question {
+            font-weight: 600;
+            font-size: 1.15rem;
+            color: var(--forest-dark);
+            margin-bottom: 12px;
+        }
+        
+        .faq-answer {
+            color: var(--soft-gray);
+        }
+        
+        /* Closing CTA */
+        .closing-cta {
+            text-align: center;
+            padding: 100px 20px;
+        }
+        
+        .closing-cta h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        
+        .closing-cta p {
+            font-size: 1.25rem;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--forest-dark);
+            color: rgba(248, 246, 241, 0.6);
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.1rem;
+            }
+            
+            h2 {
+                font-size: 1.8rem;
+            }
+            
+            .step {
+                flex-direction: column;
+                gap: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>You don't have to carry this alone.</h1>
+            <p class="hero-subtitle">Real connection. Real listening. Real support from a psychiatric nurse practitioner who sees you as a person, not a chart.</p>
+            <a href="#contact" class="cta-button">Let's Talk About What's Going On</a>
+        </div>
+    </section>
+
+    <!-- Who This Is For -->
+    <section class="section">
+        <h2>Who This Is For</h2>
+        <p class="who-for">Maybe you've been told your concerns aren't "bad enough" for help. Maybe you've felt rushed through appointments that left you with more questions than answers. Or maybe you're just tired of pretending everything's fine. If you're looking for someone who will actually hear you out—without judgment, without hurry—you're in the right place.</p>
+    </section>
+
+    <!-- Problems We Help With -->
+    <section class="section section-alt">
+        <h2>You Might Be Dealing With...</h2>
+        <div class="problems-grid">
+            <div class="problem-item">A mind that won't quiet down, even when you're exhausted</div>
+            <div class="problem-item">Sadness that lingers longer than it should</div>
+            <div class="problem-item">Memories or experiences that still weigh on you</div>
+            <div class="problem-item">Trouble focusing when it matters most</div>
+            <div class="problem-item">Nights where sleep just won't come</div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section">
+        <h2>What It Looks Like to Work Together</h2>
+        <div class="steps">
+            <div class="step">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <h3>Reach Out</h3>
+                    <p>Send a message. Tell me a little about what's happening. I'll respond personally within one business day.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <h3>We'll Talk</h3>
+                    <p>In our first conversation, my only job is to understand where you are and what you need. No pressure. No judgment.</p>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <h3>Find Your Footing</h3>
+                    <p>Together, we'll build a plan that feels right for you—one step at a time, with me beside you the whole way.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NP Bio -->
+    <section class="section section-dark">
+        <div class="bio-section">
+            <div class="bio-photo">Photo</div>
+            <div>
+                <h2>About Cammie</h2>
+                <p>I'm a board-certified psychiatric mental health nurse practitioner, but more than that, I'm someone who believes that healing happens in the context of trust. I've sat across from people who felt broken, who thought they'd tried everything, who were convinced nothing would help. And I've watched them find their way back to themselves—not because of a magic solution, but because they finally had someone in their corner who truly listened. That's what I offer you: someone in your corner.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQs -->
+    <section class="section section-alt">
+        <h2>Common Questions</h2>
+        <div class="faq-item">
+            <div class="faq-question">What if I'm nervous about opening up?</div>
+            <div class="faq-answer">That's completely normal. You don't have to share everything at once. We'll move at your pace, and you get to decide what feels safe to talk about.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">Will I see the same person every time?</div>
+            <div class="faq-answer">Yes. Always. Consistency is how trust builds, and I don't take that lightly.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">Is this only about medication?</div>
+            <div class="faq-answer">Not at all. Medication is one tool, but we'll also talk about strategies, habits, and supports that help you feel more grounded in your daily life.</div>
+        </div>
+    </section>
+
+    <!-- Closing CTA -->
+    <section class="closing-cta section-dark" id="contact">
+        <h2>You don't have to have it all figured out to take the first step.</h2>
+        <p>Just reach out. We'll start there, together.</p>
+        <a href="#" class="cta-button">Let's Talk About What's Going On</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 My Harmony Now. Telehealth psychiatric mental health care.</p>
+    </footer>
+</body>
+</html>
